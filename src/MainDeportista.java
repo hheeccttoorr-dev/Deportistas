@@ -6,7 +6,7 @@ public class MainDeportista {
 
         // Array de futbolistas ordenado por goles
         Futbolista[] futbolistas = {
-                new Futbolista("Marcos", 5),
+                new Futbolista("Marcos", 4),
                 new Futbolista("Lucía", 12),
                 new Futbolista("Sara", 8)
         };
