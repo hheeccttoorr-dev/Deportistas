@@ -18,6 +18,21 @@ Clase de prueba: MainDeportista.
 
 3.	Comprueba estos resultados:
 
-Deportista	       Dato	        exportar()
-Futbolista Lucía	 12 goles	    Lucía;36.0
-Ciclista Pablo	   250.0 km	    Pablo;25.0
+Deportista:
+
+Futbolista Lucía
+
+Ciclista Pablo
+
+
+Dato:
+
+12 goles
+
+250.0 km
+
+exportar():
+
+Lucía;36.0
+
+Pablo;25.0
